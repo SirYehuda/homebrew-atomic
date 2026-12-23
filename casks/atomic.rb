@@ -1,6 +1,6 @@
 cask "atomic" do
-  version "1.0.0"
-  sha256 "f903eeef97895a263677b3d030f06c1852db8436703aa04e18ea9f29aaafea7d"
+  version "1.0.1"
+  sha256 "8d23fb59d2060233919f885918ea5903d9195647a2413596788e74ff5ea68d37"
 
   domain = "https://github.com"
   repo = "/SirYehuda/Atomic"
