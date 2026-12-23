@@ -10,7 +10,7 @@ cask "atomic" do
   desc "Tiny macro recorder and utility panel for macOS"
   homepage "#{domain}#{repo}"
 
-  depends_on macos: ">= :catalina"
+  depends_on macos: :catalina
 
   app "Atomic.app"
 
