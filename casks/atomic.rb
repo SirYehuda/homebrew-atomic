@@ -1,13 +1,13 @@
 cask "atomic" do
-  version "1.2.0"
+  version "1.3.0"
 
   on_intel do
-    sha256 "f3855443d8f821173d4adadb3230a20aef3c61ca2b6397d1e94166a8e05d47e6"
+    sha256 "ac2a89adf64deb8ddb2f88e37b43ec89f9a9e838402f5d8ee7a3bb158f063659"
     url "https://github.com/SirYehuda/Atomic/releases/download/v#{version}/Atomic-intel.dmg"
   end
 
   on_arm do
-    sha256 "98bdb3e56d39a789c18d2d063bd8ad0ed2bd1d225437b21ac83a3f2c50191697"
+    sha256 "4066eff1a56436f9f5c9ac626661bc64d6c0555376fc0a85ca8608844135eb46"
     url "https://github.com/SirYehuda/Atomic/releases/download/v#{version}/Atomic-silicon.dmg"
   end
 
